@@ -188,7 +188,7 @@
     "@img/sharp-webcontainers-wasm32": "0.35.5",
     "@img/sharp-win32-arm64": "0.35.5",
     "@img/sharp-win32-ia32": "0.35.5",
-    "@img/sharp-win32-x64": "0.35.5"
+    "@img/sharp-win32-x64": "0.35.6"
   },
   "peerDependenciesMeta": {
     "@types/node": {
