@@ -199,7 +199,7 @@
     "@biomejs/biome": "^2.6.6",
     "@cpplint/cli": "^0.1.0",
     "@emnapi/runtime": "^1.11.3",
-    "@img/sharp-libvips-dev": "1.3.4",
+    "@img/sharp-libvips-dev": "1.3.5",
     "@img/sharp-libvips-dev-wasm32": "1.3.4",
     "@img/sharp-libvips-win32-arm64": "1.3.4",
     "@img/sharp-libvips-win32-ia32": "1.3.4",
